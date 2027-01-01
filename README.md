@@ -6,7 +6,7 @@ It opens M3U playlists, Xtream Codes accounts and Stalker portals. Vuzo does not
 
 ## Download
 
-Get the latest version from the [Releases page](https://github.com/aravind9643/vuzo-iptv-player/releases/latest):
+Get the latest version from the [Releases page](https://github.com/aravind9643/vuzo-iptv-desktop/releases/latest):
 
 - **Windows 10 and 11**: `…-windows-setup.exe`
 - **macOS**: `…-mac-arm64.dmg` for Apple Silicon (M1 and later), `…-mac-x64.dmg` for Intel

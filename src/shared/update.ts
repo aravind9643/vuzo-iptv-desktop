@@ -1,5 +1,5 @@
 /** Where releases are published, and so where updates come from. */
-export const RELEASES_REPO = 'aravind9643/vuzo-iptv-player'
+export const RELEASES_REPO = 'aravind9643/vuzo-iptv-desktop'
 export const RELEASES_PAGE = `https://github.com/${RELEASES_REPO}/releases/latest`
 
 export type UpdateStatus =
