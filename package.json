@@ -6,7 +6,7 @@
   "main": "./out/main/index.js",
   "author": "Aravind Merugu",
   "license": "MIT",
-  "homepage": "https://github.com/aravind9643/vuzo-iptv-player",
+  "homepage": "https://github.com/aravind9643/vuzo-iptv-desktop",
   "scripts": {
     "format": "prettier --write .",
     "lint": "eslint --cache .",
